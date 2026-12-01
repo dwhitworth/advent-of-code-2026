@@ -1,12 +1,5 @@
-values = File.readlines(File.join(__dir__, 'input.csv')).map { |line| line.strip.to_i }
+values = File.readlines(File.join(__dir__, 'input.txt')).map { |line| line.strip.to_i }
 
-count = Hash.new(0)
+by_count = values.tally.sort_by { |value, count| count }.map(&:first)
 
-values.each do |value|
-    count[value] += 1
-end
-
-sorted = count.sort_by { |k, v| v }.to_h
-
-puts sorted
-
+p [by_count.last(3).inject(:*), by_count.first(3).inject(:*)]
