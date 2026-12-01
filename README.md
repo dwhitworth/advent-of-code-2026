@@ -10,7 +10,7 @@ Puzzle inputs aren't committed: Advent of Code asks people not to share them.
 
 ## Running
 
-Ruby 4.0 (see `.ruby-version`). Each day lives in `dayNN/`, with its puzzle input saved locally as `dayNN/input.txt`:
+Ruby 4.0 (see `.ruby-version`). Each day lives in `dayNN/`, with its puzzle input saved locally as `dayNN/input.*` (git-ignored):
 
 ```sh
 ruby day01/solution.rb

@@ -1,4 +1,4 @@
 # Advent of Code asks that puzzle inputs aren't shared
-input*.txt
+input*
 inputs/
 .DS_Store

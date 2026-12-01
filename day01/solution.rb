@@ -1,4 +1,4 @@
-values = File.readlines('input.csv').map { |line| line.strip.to_i }
+values = File.readlines(File.join(__dir__, 'input.csv')).map { |line| line.strip.to_i }
 
 count = Hash.new(0)
 
